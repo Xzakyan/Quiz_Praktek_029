@@ -17,7 +17,7 @@ function HistoryStack() {
     return (
         <Stack.Navigator>
             <Stack.Screen
-                name="HistoryList"
+                name="History"
                 component={HistoryScreen}
                 options={{ title: 'Riwayat Laporan' }}
             />
@@ -51,7 +51,7 @@ export default function App() {
                     }}
                 />
                 <Tab.Screen
-                    name="HistoryTab"
+                    name="History"
                     component={HistoryStack}
                     options={{
                         tabBarLabel: 'Riwayat',

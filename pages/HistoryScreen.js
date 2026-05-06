@@ -9,7 +9,7 @@ import {
     ActivityIndicator
 } from "react-native";
 import { MaterialIcons } from '@expo/vector-icons';
-import { supabase } from "../services/supabase";
+import { supabase } from "../supabase";
 import { useFocusEffect } from '@react-navigation/native';
 
 export default function HistoryScreen({ navigation }) {

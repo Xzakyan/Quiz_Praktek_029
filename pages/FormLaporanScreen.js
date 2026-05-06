@@ -10,7 +10,7 @@ import {
     ScrollView
 } from "react-native";
 import { Picker } from "@react-native-picker/picker";
-import { supabase } from "../services/supabase";
+import { supabase } from "../supabase";
 
 const FormScreen = ({ navigation }) => {
     const [nama, setNama] = useState("");
